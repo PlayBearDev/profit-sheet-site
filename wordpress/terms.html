@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Terms of use: Profit Sheet for Printify (WordPress plugin)</title>
+<meta name="description" content="Terms of use of the Profit Sheet for Printify WordPress plugin by PlayBear.">
+<link rel="canonical" href="https://playbeardev.github.io/profit-sheet-site/wordpress/terms.html">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
+<style>
+:root{--ink:#1d2330;--muted:#5a6272;--accent:#2f6f4f;--accent-d:#245a3f;--bg:#f5f7f6;--line:#dfe5e1}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--accent-d)}img{max-width:100%;height:auto;display:block}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+.brand img{width:32px;height:32px}
+nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-size:15px}
+main{padding:36px 0 48px}
+h1{font-size:34px;line-height:1.2;margin:0 0 14px}h2{font-size:22px;margin:32px 0 8px}
+.lead{font-size:18px;color:var(--muted)}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin:22px 0}
+.shot{border-radius:12px;border:1px solid var(--line);box-shadow:0 12px 36px rgba(30,60,45,.12)}
+.btn{display:inline-block;padding:11px 20px;border-radius:10px;font-weight:600;text-decoration:none;background:var(--accent);color:#fff;margin:6px 8px 6px 0}
+.btn.ghost{background:#fff;color:var(--accent-d);border:1px solid var(--accent)}
+code{background:#eef2ef;padding:1px 5px;border-radius:5px;font-size:.92em}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:14px;background:#fff}
+@media (max-width:600px){h1{font-size:27px}nav a{margin-left:10px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="../"><img src="../img/icon-128.png" alt="">Profit Sheet for Printify</a>
+<nav><a href="../">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</div></header>
+<main><div class="wrap">
+<h1>Terms of use: Profit Sheet for Printify (WordPress plugin)</h1>
+<p>Last updated: 21 December 2026</p>
+<p>These terms are an agreement between you and PlayBear ("we") for the WordPress plugin Profit Sheet for Printify ("the
+plugin"). By installing or using the plugin you accept them. If you do not agree, please delete it.</p>
+<h2>1. What the plugin is</h2>
+<p>The plugin reads product and shipping data from your own Printify account and prices from your own WooCommerce store,
+and shows an estimate of the profit of each product variant. It is free and complete: all products, all pages, any
+shop of your Printify account.</p>
+<h2>2. Licence</h2>
+<p>The plugin is free software, released under the GNU General Public License, version 2 or (at your option) any later
+version (https://www.gnu.org/licenses/gpl-2.0.html). You may use, study, change and share it under that licence.
+Nothing in these terms takes away a right the licence gives you.</p>
+<h2>3. Your Printify account and token</h2>
+<ul>
+<li>You need a Printify account and a Personal Access Token that you create yourself. Use only a token for an account
+  you own or are allowed to manage.</li>
+<li>Create the token with read permissions only (<code>shops.read</code>, <code>products.read</code>, <code>catalog.read</code>). The plugin never needs
+  write permissions and never changes anything in Printify.</li>
+<li>The token is stored in the database of your own WordPress site. Keeping that site, its database and its backups
+  safe is your responsibility. You can remove the token at any time with "Forget token" and delete it in Printify.</li>
+<li>Your use of Printify and of Printify's API stays subject to Printify's own terms.</li>
+</ul>
+<h2>4. The numbers are estimates</h2>
+<p>The plugin calculates with the data Printify returns, the prices in your store and the fee settings you choose. Please
+keep in mind:</p>
+<ul>
+<li>The built-in fee presets (WooPayments, Stripe, PayPal, Etsy, Shopify) are simplified and may be out of date. They
+  describe one common case (for example cards issued in the United States). Providers change their fees, and fees
+  differ by country, plan and payment method. Check your own fees and edit the numbers if needed.</li>
+<li>Shipping is Printify's catalog price for one item to the country you choose. Real orders can differ, for example
+  with several items in one order, another shipping method, or a price change.</li>
+<li>Store prices are matched by SKU. A product without a matching SKU is shown with the price saved in Printify.</li>
+<li>All amounts are US dollars. If your store sells in another currency, nothing is converted.</li>
+<li>Results are before income tax, sales tax and VAT, and they leave out costs the plugin cannot know, such as
+  advertising, refunds, currency conversion and subscriptions.</li>
+</ul>
+<p>The plugin is a calculation aid. It is not accounting, tax, legal or financial advice. You decide your prices and you
+are responsible for those decisions.</p>
+<h2>5. Printify is not involved</h2>
+<p>PlayBear alone provides the plugin. In particular:</p>
+<ul>
+<li>PlayBear is solely responsible for the plugin.</li>
+<li>Printify is not liable for any fault in the plugin or for any harm that may result from installing or using it.</li>
+<li>Printify cannot provide assistance with installing or using the plugin. Send questions and problems to PlayBear, not
+  to Printify.</li>
+<li>PlayBear is solely responsible for any liability that may arise from your access to or use of the plugin, including
+  its development, use, marketing, distribution and support, and the way it accesses, uses and stores your Printify
+  data.</li>
+</ul>
+<p>The plugin is not affiliated with, endorsed or supported by Printify, Inc. "Printify" is a trademark of Printify, Inc.,
+used only to describe compatibility. WooCommerce, WooPayments, Stripe, PayPal, Etsy and Shopify are trademarks of their
+owners and are named only to describe compatibility and the fee presets. The plugin is not affiliated with or endorsed
+by any of them.</p>
+<h2>6. Fair use</h2>
+<p>Use the plugin for its purpose: looking at the profit of your own products. Do not use it to break Printify's terms or
+anyone's rights, and do not change it to send large numbers of requests to Printify.</p>
+<h2>7. Privacy</h2>
+<p>Your data stays in your own WordPress site, and your token is sent only to Printify's API. The details are in the
+privacy policy: https://playbeardev.github.io/profit-sheet-site/wordpress/privacy.html</p>
+<h2>8. Pro add-on</h2>
+<p>The plugin's page links to a sign-up page for news about a planned, separate, paid Pro add-on. Signing up is optional
+and free, and it happens on Gumroad, outside the plugin. This plugin takes no payment and does not need the add-on.</p>
+<h2>9. No warranty</h2>
+<p>The plugin is provided "as is" and "as available". We work to make it correct, but we do not promise that it is free
+of errors, that the numbers are exact, or that it will always work. Printify, WordPress and WooCommerce may change at
+any time, which can stop the plugin from working.</p>
+<h2>10. Limit of liability</h2>
+<p>As far as the law allows, PlayBear is not liable for lost profit, lost sales, lost data or other indirect loss from
+using or not being able to use the plugin, including decisions made with its numbers. Nothing in these terms limits
+rights that the law of your country does not allow to be limited.</p>
+<h2>11. Changes and ending</h2>
+<p>We may update the plugin and these terms. If the terms change in an important way, the date at the top changes and the
+new terms are published at the same address. You can stop using the plugin at any time by deleting it. We may stop
+offering it.</p>
+<h2>12. Law</h2>
+<p>These terms are governed by the law of the Republic of Korea. If you are a consumer, the mandatory consumer protection
+rules of the country where you live still apply to you.</p>
+<h2>13. Contact</h2>
+<p>PlayBear, through the plugin's support forum: https://wordpress.org/support/plugin/profit-sheet-for-printify/</p>
+</div></main>
+<footer><div class="wrap">
+&copy; 2026 PlayBear &middot; <a href="mailto:playbot204@gmail.com">playbot204@gmail.com</a> &middot;
+<a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms of use</a><br>
+Not affiliated with, endorsed or supported by Printify, Inc. "Printify" is a trademark of Printify, Inc., used only to describe compatibility.
+</div></footer>
+</body>
+</html>

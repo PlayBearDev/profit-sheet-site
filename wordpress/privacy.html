@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Privacy policy: Profit Sheet for Printify (WordPress plugin)</title>
+<meta name="description" content="Privacy policy of the Profit Sheet for Printify WordPress plugin by PlayBear.">
+<link rel="canonical" href="https://playbeardev.github.io/profit-sheet-site/wordpress/privacy.html">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
+<style>
+:root{--ink:#1d2330;--muted:#5a6272;--accent:#2f6f4f;--accent-d:#245a3f;--bg:#f5f7f6;--line:#dfe5e1}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--accent-d)}img{max-width:100%;height:auto;display:block}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+.brand img{width:32px;height:32px}
+nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-size:15px}
+main{padding:36px 0 48px}
+h1{font-size:34px;line-height:1.2;margin:0 0 14px}h2{font-size:22px;margin:32px 0 8px}
+.lead{font-size:18px;color:var(--muted)}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin:22px 0}
+.shot{border-radius:12px;border:1px solid var(--line);box-shadow:0 12px 36px rgba(30,60,45,.12)}
+.btn{display:inline-block;padding:11px 20px;border-radius:10px;font-weight:600;text-decoration:none;background:var(--accent);color:#fff;margin:6px 8px 6px 0}
+.btn.ghost{background:#fff;color:var(--accent-d);border:1px solid var(--accent)}
+code{background:#eef2ef;padding:1px 5px;border-radius:5px;font-size:.92em}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:14px;background:#fff}
+@media (max-width:600px){h1{font-size:27px}nav a{margin-left:10px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="../"><img src="../img/icon-128.png" alt="">Profit Sheet for Printify</a>
+<nav><a href="../">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</div></header>
+<main><div class="wrap">
+<h1>Privacy policy: Profit Sheet for Printify (WordPress plugin)</h1>
+<p>Last updated: 21 December 2026</p>
+<p>Profit Sheet for Printify ("the plugin") is a plugin for WordPress and WooCommerce, published by PlayBear. It shows
+sellers of Printify products the profit of each product variant after Printify's cost, shipping and payment or
+marketplace fees.</p>
+<p>This policy is for the store owner who installs the plugin. The plugin does nothing on the public pages of a shop and
+handles no data about a shop's visitors or customers.</p>
+<h2>The short version</h2>
+<ul>
+<li>Everything stays in your own WordPress site. PlayBear has no server for this plugin and never receives your token,
+  your products, your prices or anything else.</li>
+<li>Your Printify token is stored in your own WordPress database and is sent only to <code>api.printify.com</code>, Printify's own
+  API, from your own web server.</li>
+<li>No analytics, no tracking, no ads, no cookies, no account with PlayBear.</li>
+<li>To delete everything: press "Forget token" on the plugin's page, or delete the plugin.</li>
+</ul>
+<h2>What the plugin handles, and where it goes</h2>
+<p><strong>Your Printify token.</strong> You create a read-only token in your Printify account and paste it into the plugin's page.
+Your browser sends it once to your own WordPress site, which checks it with Printify and then saves it in the
+WordPress database (option <code>pbps_token</code>). After that it is sent in exactly one way: as the <code>Authorization</code> header of
+HTTPS requests from your web server to <code>https://api.printify.com</code>, so that Printify returns your own data. It is
+never shown again, never sent back to your browser, never put in a web address, never written to a log, and never
+sent to PlayBear or to anyone else.</p>
+<p>Anyone who can read your WordPress database (for example your hosting company, or a person with a database backup)
+can read the token there, like other secrets WordPress stores. The token only allows reading: create it with the three
+read scopes and nothing else.</p>
+<p><strong>Your Printify data.</strong> With that token your site reads, from Printify's official API:</p>
+<ul>
+<li>the list of your shops (id, name, sales channel);</li>
+<li>the products of the shop you choose: product names, variant names, SKUs, prices, Printify costs and availability;</li>
+<li>Printify's shipping prices for those products, from Printify's catalog.</li>
+</ul>
+<p>Your site keeps these answers for 6 hours (as WordPress transients, in your database or in your site's object cache)
+so that looking at the sheet again does not ask Printify again. "Refresh from Printify" deletes them at once. Your
+browser receives a trimmed copy to show the table; it is gone when you close or reload the page.</p>
+<p>The plugin does not read orders, customers, addresses, payments or your Printify profile. It cannot change anything in
+your Printify account: it asks only for read permissions and only makes read requests.</p>
+<p><strong>Your store's prices.</strong> To show what your store really charges, the plugin looks up the WooCommerce products that
+have the same SKUs and reads their prices. This happens inside your site. Nothing about your store is sent to
+Printify or to PlayBear, and the plugin changes nothing in your store.</p>
+<p><strong>Your settings.</strong> The fee preset and fee numbers, target margin, ship-to country, shipping charged to the buyer and
+the id of the last shop you opened are saved in your WordPress database (option <code>pbps_settings</code>).</p>
+<p><strong>CSV files.</strong> "Export CSV" builds the file inside your browser and saves it to your computer like any download.</p>
+<h2>What the plugin does not do</h2>
+<ul>
+<li>No analytics, telemetry, crash reports, advertising or tracking of any kind.</li>
+<li>No cookies of its own and no user account. (You are logged in to your own WordPress as usual.)</li>
+<li>No code, fonts or images loaded from other sites: everything the plugin runs is inside the installed plugin.</li>
+<li>Nothing on the front end of your shop. Your customers' browsers never load anything from this plugin.</li>
+<li>It does not sell, share or transfer any data, because PlayBear does not receive any.</li>
+</ul>
+<h2>Network connections</h2>
+<p>The plugin makes requests to one host only: <code>api.printify.com</code>. They are made by your web server, and only when a
+user who may manage WooCommerce presses Connect, Analyse or Refresh from Printify. Nothing is sent in the background
+or on a schedule.</p>
+<p>The plugin's page also shows ordinary links (the Printify token page, the fee pages of WooPayments, Stripe, PayPal,
+Etsy and Shopify, this policy, the terms, the support forum on WordPress.org and a sign-up page on Gumroad for news
+about a planned Pro add-on). A link is opened in a new browser tab only when you click it; the plugin does not contact
+those sites by itself. Those sites have their own privacy policies. If you sign up on Gumroad, you give your email
+address there, outside the plugin, under Gumroad's terms.</p>
+<h2>Printify is a separate company</h2>
+<p>Requests to <code>api.printify.com</code> are handled by Printify under Printify's own terms
+(https://printify.com/terms-of-service/) and privacy policy (https://printify.com/privacy-policy/). As with any
+request to a website, Printify sees the IP address of your web server, the token you created and a <code>User-Agent</code>
+header that names this plugin and its version.</p>
+<p>PlayBear alone is responsible for this plugin and for its support. Printify does not provide or support it. The plugin
+is not affiliated with, endorsed or supported by Printify, Inc. "Printify" is a trademark of Printify, Inc., used only
+to describe compatibility.</p>
+<h2>How to delete your data</h2>
+<ul>
+<li><strong>Forget token</strong> (on the plugin's page) removes the token, your saved settings and all cached Printify data from
+  your site at once.</li>
+<li><strong>Deleting the plugin</strong> on the Plugins screen removes the same things. Only deactivating it keeps them.</li>
+<li>To make the token itself useless, delete it in your Printify account as well. Printify tokens also expire after one
+  year.</li>
+</ul>
+<h2>Who can use the page</h2>
+<p>Only WordPress users who may manage WooCommerce (administrators and shop managers). Everyone else is refused, both on
+the page and on the plugin's REST routes.</p>
+<h2>Children</h2>
+<p>The plugin is a business tool for sellers and is not directed at children.</p>
+<h2>Changes to this policy</h2>
+<p>If the plugin ever starts handling data differently, this policy will be updated first and the date at the top will
+change.</p>
+<h2>Contact</h2>
+<p>PlayBear, through the plugin's support forum: https://wordpress.org/support/plugin/profit-sheet-for-printify/</p>
+</div></main>
+<footer><div class="wrap">
+&copy; 2026 PlayBear &middot; <a href="mailto:playbot204@gmail.com">playbot204@gmail.com</a> &middot;
+<a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms of use</a><br>
+Not affiliated with, endorsed or supported by Printify, Inc. "Printify" is a trademark of Printify, Inc., used only to describe compatibility.
+</div></footer>
+</body>
+</html>
